@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>BV Sagar Cricket Academy | Professional Cricket Coaching – Jaggaiahpeta, NTR District, AP</title>
+  <meta name="description" content="BV Sagar Cricket Academy – Professional cricket coaching in Jaggaiahpeta, NTR District, Andhra Pradesh. Expert training for U12, U16 & Adults. Join today!" />
+  <meta name="keywords" content="Cricket Academy Jaggaiahpeta, Cricket Coaching NTR District, BV Sagar Cricket Academy, Cricket Training Andhra Pradesh, Cricket Academy near me, Professional Cricket Coaching AP" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="BV Sagar Cricket Academy" />
+  <meta property="og:title" content="BV Sagar Cricket Academy | Professional Cricket Coaching – Jaggaiahpeta AP" />
+  <meta property="og:description" content="Jaggaiahpeta's premier cricket coaching academy in NTR District, Andhra Pradesh." />
+  <meta property="og:type" content="website" />
+
+  <!-- Poppins font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ══════════════════════════════════════════════════
+       1. DESIGN TOKENS
+    ══════════════════════════════════════════════════ */
+    :root {
+      --green:       #0B3D2E;
+      --green-deep:  #071f17;
+      --green-mid:   #134d3a;
+      --green-light: #1a6646;
+      --green-pale:  #e8f2ec;
+      --gold:        #D4AF37;
+      --gold-lt:     #f0cc55;
+      --gold-pale:   #fdf7e3;
+      --white:       #ffffff;
+      --grey:        #F5F5F5;
+      --grey-bd:     #e0e0e0;
+      --grey-dk:     #9e9e9e;
+      --text:        #111111;
+      --text-soft:   #555555;
+      --wa:          #25D366;
+      --ff:          'Poppins', sans-serif;
+      --r:           10px;
+      --rlg:         16px;
+      --ease:        cubic-bezier(.25,.46,.45,.94);
+      --tr:          .35s var(--ease);
+      --sh-sm:       0 2px 12px rgba(11,61,46,.08);
+      --sh-md:       0 8px 36px rgba(11,61,46,.14);
+      --sh-lg:       0 18px 60px rgba(11,61,46,.20);
+      --sh-gold:     0 6px 28px rgba(212,175,55,.38);
+    }
+
+    /* ══════════════════════════════════════════════════
+       2. RESET
+    ══════════════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--ff);
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { font-family: var(--ff); cursor: pointer; border: none; background: none; }
+
+    /* ══════════════════════════════════════════════════
+       3. LAYOUT HELPERS
+    ══════════════════════════════════════════════════ */
+    .wrap {
+      width: min(92%, 1160px);
+      margin-inline: auto;
+    }
+    .sp  { padding-block: 80px; }
+    .spm { padding-block: 56px; }
+
+    /* ══════════════════════════════════════════════════
+       4. TYPOGRAPHY HELPERS
+    ══════════════════════════════════════════════════ */
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .tag::before {
+      content: ''; width: 20px; height: 2px;
+      background: var(--gold); border-radius: 1px; flex-shrink: 0;
+    }
+
+    /* Fluid headings — scale smoothly from phone to desktop */
+    .h-xl  { font-size: clamp(2.6rem, 8vw + .5rem, 8rem);  font-weight: 900; line-height: .95; letter-spacing: -2px; }
+    .h-lg  { font-size: clamp(1.9rem, 4vw + .4rem, 3.6rem); font-weight: 800; line-height: 1.1; letter-spacing: -.5px; }
+    .h-md  { font-size: clamp(1.4rem, 2.5vw + .2rem, 2rem); font-weight: 700; line-height: 1.2; }
+    .h-sm  { font-size: clamp(1.1rem, 1.5vw + .1rem, 1.4rem); font-weight: 700; }
+    .body  { font-size: clamp(.88rem, 1vw + .1rem, 1.05rem); font-weight: 300; line-height: 1.8; color: var(--text-soft); }
+
+    /* ══════════════════════════════════════════════════
+       5. BUTTONS
+    ══════════════════════════════════════════════════ */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(11px, 2vw, 14px) clamp(20px, 3vw, 28px);
+      font-family: var(--ff); font-size: clamp(.82rem, 1.2vw, .92rem);
+      font-weight: 600; letter-spacing: .4px; border-radius: 6px;
+      cursor: pointer; transition: var(--tr); border: none;
+      white-space: nowrap; text-decoration: none;
+    }
+    .btn svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+    .btn-gold   { background: var(--gold);  color: var(--green-deep); }
+    .btn-gold:hover   { background: var(--gold-lt); transform: translateY(-2px); box-shadow: var(--sh-gold); }
+
+    .btn-green  { background: var(--green); color: var(--white); }
+    .btn-green:hover  { background: var(--green-mid); transform: translateY(-2px); box-shadow: var(--sh-md); }
+
+    .btn-wa     { background: var(--wa);    color: var(--white); }
+    .btn-wa:hover     { background: #1fb858; transform: translateY(-2px); box-shadow: 0 6px 24px rgba(37,211,102,.4); }
+
+    .btn-ow     { background: transparent; color: var(--white);    border: 2px solid rgba(255,255,255,.4); }
+    .btn-ow:hover     { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.7); }
+
+    .btn-og     { background: transparent; color: var(--green);    border: 2px solid var(--green); }
+    .btn-og:hover     { background: var(--green); color: var(--white); transform: translateY(-2px); }
+
+    /* full-width on mobile helper */
+    .btn-full { width: 100%; }
+
+    /* ══════════════════════════════════════════════════
+       6. SCROLL REVEAL
+    ══════════════════════════════════════════════════ */
+    .sr { opacity: 0; transform: translateY(28px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+    .sr.in { opacity: 1; transform: none; }
+    .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; }
+    .d3 { transition-delay: .3s; } .d4 { transition-delay: .4s; }
+    .d5 { transition-delay: .5s; }
+
+    /* ══════════════════════════════════════════════════
+       7. NAVBAR
+    ══════════════════════════════════════════════════ */
+    #nav {
+      position: fixed; inset-block-start: 0; inset-inline: 0;
+      z-index: 900; padding-block: 18px;
+      transition: background .4s, padding .4s, box-shadow .4s;
+    }
+    #nav.solid {
+      background: rgba(255,255,255,.97);
+      padding-block: 11px;
+      box-shadow: 0 1px 0 var(--grey-bd), var(--sh-sm);
+      backdrop-filter: blur(16px);
+    }
+    /* text colour flips on scroll */
+    #nav.solid .logo-name { color: var(--text); }
+    #nav.solid .logo-tag  { color: var(--grey-dk); }
+    #nav.solid .nl        { color: var(--text-soft); }
+    #nav.solid .nl:hover  { color: var(--green); background: rgba(11,61,46,.05); }
+    #nav.solid .ham span  { background: var(--text); }
+
+    .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+    /* Logo */
+    .logo { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .logo-icon {
+      width: 38px; height: 38px; flex-shrink: 0;
+      background: var(--gold); border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-icon svg { width: 20px; height: 20px; fill: var(--green-deep); }
+    .logo-text { min-width: 0; }
+    .logo-name {
+      display: block; font-size: clamp(.75rem, 2vw, .98rem);
+      font-weight: 800; letter-spacing: -.2px; color: var(--white);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      transition: color .3s;
+    }
+    .logo-tag {
+      display: block; font-size: 9px; letter-spacing: 1.5px;
+      text-transform: uppercase; color: rgba(255,255,255,.5);
+      white-space: nowrap; transition: color .3s;
+    }
+
+    /* Desktop links */
+    .nav-links { display: flex; align-items: center; gap: 2px; }
+    .nl {
+      font-size: .86rem; font-weight: 500; padding: 7px 12px;
+      border-radius: 6px; color: rgba(255,255,255,.82);
+      transition: color .2s, background .2s; white-space: nowrap;
+    }
+    .nl:hover { color: var(--gold); background: rgba(212,175,55,.1); }
+
+    .nav-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    /* Hamburger */
+    .ham {
+      display: none; flex-direction: column; gap: 5px;
+      padding: 8px; border-radius: 6px; transition: background .2s;
+    }
+    .ham:hover { background: rgba(255,255,255,.08); }
+    .ham span  { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 2px; transition: var(--tr); }
+    .ham.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .ham.open span:nth-child(2) { opacity: 0; }
+    .ham.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Fullscreen drawer */
+    .drawer {
+      display: none; position: fixed; inset: 0; z-index: 890;
+      background: var(--green-deep); overflow-y: auto;
+      flex-direction: column; align-items: center; justify-content: center;
+      gap: 28px; padding: 80px 24px 40px;
+    }
+    .drawer.open { display: flex; }
+    .drawer a {
+      font-size: clamp(1.8rem, 7vw, 2.8rem); font-weight: 800;
+      color: var(--white); transition: color .2s; text-align: center;
+    }
+    .drawer a:hover { color: var(--gold); }
+    .drawer-close {
+      position: absolute; top: 22px; right: 24px;
+      font-size: 1.5rem; color: rgba(255,255,255,.5);
+      padding: 8px; border-radius: 6px; transition: color .2s;
+    }
+    .drawer-close:hover { color: var(--white); }
+
+    /* ══════════════════════════════════════════════════
+       8. HERO
+    ══════════════════════════════════════════════════ */
+    #hero {
+      position: relative; min-height: 100svh;
+      display: flex; align-items: center; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=1920&q=80') center/cover no-repeat;
+      animation: heroPan 12s ease-out forwards;
+    }
+    @keyframes heroPan {
+      from { transform: scale(1.08); }
+      to   { transform: scale(1.00); }
+    }
+    .hero-ov {
+      position: absolute; inset: 0;
+      background: linear-gradient(115deg, rgba(7,31,23,.95) 0%, rgba(11,61,46,.80) 45%, rgba(11,61,46,.40) 75%, transparent 100%);
+    }
+    /* dot grid decoration — hidden on tiny screens */
+    .hero-dots {
+      position: absolute; top: 10%; right: 8%;
+      width: 130px; height: 130px;
+      background-image: radial-gradient(circle, rgba(212,175,55,.22) 1.5px, transparent 1.5px);
+      background-size: 16px 16px; pointer-events: none;
+    }
+
+    .hero-wrap {
+      position: relative; z-index: 2;
+      padding-top: clamp(80px, 14vw, 110px);
+      padding-bottom: clamp(80px, 10vw, 100px);
+      width: 100%;
+    }
+    .hero-inner { max-width: 680px; }
+
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 11px; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 20px;
+      animation: fadeUp .7s var(--ease) .3s both;
+    }
+    .hero-tag::before { content: ''; width: 24px; height: 2px; background: var(--gold); }
+
+    .hero-h1 {
+      color: var(--white);
+      animation: fadeUp .8s var(--ease) .5s both;
+    }
+    .hero-h1 .gold { color: var(--gold); display: block; }
+
+    .hero-sub {
+      font-size: clamp(.88rem, 1.5vw + .1rem, 1.05rem);
+      font-weight: 300; color: rgba(255,255,255,.7);
+      line-height: 1.8; max-width: 500px;
+      margin-block: clamp(16px, 3vw, 24px) clamp(24px, 4vw, 36px);
+      animation: fadeUp .8s var(--ease) .7s both;
+    }
+
+    .hero-btns {
+      display: flex; flex-wrap: wrap; gap: 12px;
+      animation: fadeUp .8s var(--ease) .9s both;
+    }
+
+    .hero-loc {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: clamp(20px, 3vw, 36px);
+      font-size: .82rem; color: rgba(255,255,255,.5);
+      animation: fadeUp .8s var(--ease) 1.1s both;
+    }
+    .hero-loc svg { width: 13px; height: 13px; fill: var(--gold); flex-shrink: 0; }
+
+    /* Scroll cue */
+    .scroll-cue {
+      position: absolute; bottom: 28px; left: 50%;
+      transform: translateX(-50%); z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+      animation: fadeUp .8s var(--ease) 1.3s both;
+    }
+    .scroll-cue span { font-size: 9px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,.3); }
+    .scroll-bar { width: 1px; height: 44px; background: linear-gradient(to bottom, rgba(212,175,55,.6), transparent); animation: sBar 2s ease infinite; }
+    @keyframes sBar {
+      0%   { transform: scaleY(0); transform-origin: top; }
+      50%  { transform: scaleY(1); transform-origin: top; }
+      51%  { transform: scaleY(1); transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* ══════════════════════════════════════════════════
+       9. STATS BAR
+    ══════════════════════════════════════════════════ */
+    #stats { background: var(--green); padding-block: clamp(28px, 5vw, 44px); }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 0;
+    }
+    .stat-blk {
+      text-align: center;
+      padding: clamp(12px, 2vw, 20px) clamp(10px, 2vw, 22px);
+      position: relative;
+    }
+    .stat-blk + .stat-blk::before {
+      content: ''; position: absolute;
+      left: 0; top: 20%; bottom: 20%;
+      width: 1px; background: rgba(255,255,255,.12);
+    }
+    .stat-n {
+      font-size: clamp(1.8rem, 4vw, 3.2rem);
+      font-weight: 900; letter-spacing: -1px; color: var(--gold); line-height: 1;
+    }
+    .stat-l {
+      font-size: clamp(.68rem, 1.2vw, .78rem); font-weight: 500;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      color: rgba(255,255,255,.5); margin-top: 6px;
+    }
+
+    /* ══════════════════════════════════════════════════
+       10. ABOUT
+    ══════════════════════════════════════════════════ */
+    #about { background: var(--white); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(32px, 6vw, 72px);
+      align-items: center;
+    }
+
+    /* Image stack */
+    .about-vis { position: relative; }
+    .about-main {
+      width: 100%; aspect-ratio: 4/5;
+      object-fit: cover; border-radius: var(--rlg);
+      box-shadow: var(--sh-lg);
+    }
+    .about-float {
+      position: absolute; bottom: -24px; right: -20px;
+      width: 45%; aspect-ratio: 1;
+      object-fit: cover; border-radius: var(--r);
+      border: 4px solid var(--white); box-shadow: var(--sh-md);
+    }
+    .about-badge {
+      position: absolute; top: 24px; left: -16px;
+      background: var(--gold); border-radius: 10px;
+      padding: 14px 18px; text-align: center;
+      box-shadow: var(--sh-gold); z-index: 2;
+    }
+    .about-badge .num { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 900; color: var(--green-deep); line-height: 1; }
+    .about-badge .lbl { font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgba(11,31,23,.65); }
+
+    .about-txt { display: flex; flex-direction: column; gap: clamp(14px, 2vw, 20px); }
+
+    .mv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .mv-box {
+      background: var(--grey); border-radius: var(--r);
+      padding: 16px; border-left: 3px solid var(--gold);
+    }
+    .mv-box h4 { font-size: .85rem; font-weight: 700; color: var(--green); margin-bottom: 6px; }
+    .mv-box p  { font-size: .8rem;  font-weight: 300; color: var(--text-soft); line-height: 1.6; }
+
+    .coach-row {
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 16px; border: 1.5px solid var(--grey-bd);
+      border-radius: var(--r); background: var(--grey);
+    }
+    .coach-av {
+      width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+      background: var(--green); display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; font-weight: 800; color: var(--gold);
+    }
+    .coach-name { font-size: .9rem; font-weight: 700; color: var(--text); }
+    .coach-role { font-size: .78rem; color: var(--text-soft); margin-top: 2px; }
+    .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .chip {
+      font-size: 10px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase;
+      padding: 3px 9px; border-radius: 100px;
+      background: rgba(11,61,46,.07); color: var(--green);
+      border: 1px solid rgba(11,61,46,.15);
+    }
+
+    /* ══════════════════════════════════════════════════
+       11. PROGRAMS
+    ══════════════════════════════════════════════════ */
+    #programs { background: var(--grey); }
+
+    .prog-hd {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 20px; flex-wrap: wrap; margin-bottom: clamp(32px, 5vw, 52px);
+    }
+
+    .prog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: 20px;
+    }
+
+    .prog-card {
+      background: var(--white); border-radius: var(--rlg);
+      padding: clamp(24px, 4vw, 36px) clamp(20px, 3vw, 30px) clamp(20px, 3vw, 28px);
+      border: 1.5px solid transparent; position: relative; overflow: hidden;
+      transition: var(--tr); display: flex; flex-direction: column;
+    }
+    .prog-card::before {
+      content: attr(data-num);
+      position: absolute; top: -8px; right: 14px;
+      font-size: clamp(4rem, 10vw, 7rem); font-weight: 900;
+      color: rgba(11,61,46,.05); line-height: 1; pointer-events: none;
+      transition: color .3s;
+    }
+    .prog-card:hover { border-color: var(--gold); box-shadow: var(--sh-md); transform: translateY(-4px); }
+    .prog-card:hover::before { color: rgba(212,175,55,.08); }
+
+    .prog-ico {
+      width: 50px; height: 50px; border-radius: 12px;
+      background: var(--green-pale); display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 18px; flex-shrink: 0;
+      transition: background .3s;
+    }
+    .prog-card:hover .prog-ico { background: var(--gold-pale); }
+
+    .prog-lvl { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+    .prog-card h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .prog-card p  { font-size: clamp(.82rem, 1.2vw, .88rem); font-weight: 300; color: var(--text-soft); line-height: 1.7; margin-bottom: 18px; }
+
+    .prog-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .ptag {
+      font-size: 11px; font-weight: 600; padding: 4px 10px;
+      border-radius: 100px; background: var(--grey); color: var(--text-soft);
+    }
+
+    .prog-skills { display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .ps {
+      display: flex; align-items: center; gap: 8px;
+      font-size: clamp(.8rem, 1.1vw, .84rem); font-weight: 400; color: var(--text-soft);
+    }
+    .ps::before { content: ''; flex-shrink: 0; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+
+    .prog-btn { margin-top: 22px; }
+
+    /* ══════════════════════════════════════════════════
+       12. FACILITIES
+    ══════════════════════════════════════════════════ */
+    #facilities { background: var(--white); }
+
+    .fac-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(28px, 5vw, 56px);
+      align-items: center;
+    }
+    .fac-txt { display: flex; flex-direction: column; gap: clamp(14px, 2vw, 18px); }
+
+    .fac-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .fac-card {
+      background: var(--grey); border-radius: var(--rlg);
+      overflow: hidden; border: 1.5px solid transparent; transition: var(--tr);
+    }
+    .fac-card:hover { border-color: var(--gold); box-shadow: var(--sh-md); transform: translateY(-3px); }
+    .fac-img { overflow: hidden; }
+    .fac-img img { width: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform .5s var(--ease); }
+    .fac-card:hover .fac-img img { transform: scale(1.07); }
+    .fac-body { padding: 14px; }
+    .fac-ico  { font-size: 1.3rem; margin-bottom: 5px; }
+    .fac-body h4 { font-size: .88rem; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .fac-body p  { font-size: .76rem; font-weight: 300; color: var(--text-soft); line-height: 1.55; }
+
+    /* ══════════════════════════════════════════════════
+       13. GALLERY
+    ══════════════════════════════════════════════════ */
+    #gallery { background: var(--grey); }
+
+    .gal-intro { text-align: center; max-width: 480px; margin-inline: auto; margin-bottom: clamp(32px, 5vw, 52px); }
+
+    /* Responsive bento: 2-col mobile, 3-col tablet, full bento desktop */
+    .gal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .gi { border-radius: var(--r); overflow: hidden; position: relative; }
+    .gi img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; transition: transform .5s var(--ease); }
+    .gi:hover img { transform: scale(1.07); }
+    .gi-ov {
+      position: absolute; inset: 0;
+      background: rgba(11,61,46,0); transition: background .35s;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .gi:hover .gi-ov { background: rgba(11,61,46,.45); }
+    .gi-zm { font-size: 1.8rem; opacity: 0; transform: scale(.7); transition: all .3s; color: var(--white); }
+    .gi:hover .gi-zm { opacity: 1; transform: scale(1); }
+
+    /* ══════════════════════════════════════════════════
+       14. ACHIEVEMENTS
+    ══════════════════════════════════════════════════ */
+    #ach { background: var(--green-deep); position: relative; overflow: hidden; }
+    #ach::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='52' height='52' viewBox='0 0 52 52' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.018'%3E%3Cpath d='M26 2l6 12 13 1.9-9.5 9.2 2.2 13L26 32.2 14.3 38.1l2.2-13L7 15.9l13-1.9z'/%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .ach-inner { position: relative; z-index: 1; }
+
+    .ach-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(28px, 5vw, 56px);
+      align-items: start;
+    }
+
+    .ach-h { color: var(--white); }
+    .ach-h .gold { color: var(--gold); }
+    .ach-tag { color: rgba(212,175,55,.7); }
+    .ach-tag::before { background: rgba(212,175,55,.7); }
+
+    .ach-list { display: flex; flex-direction: column; gap: 18px; margin-top: 28px; }
+    .ach-item { display: flex; gap: 12px; align-items: flex-start; }
+    .ach-dot {
+      width: 40px; height: 40px; flex-shrink: 0;
+      background: rgba(212,175,55,.1); border: 1px solid rgba(212,175,55,.25);
+      border-radius: 10px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.05rem;
+    }
+    .ach-item h4 { font-size: clamp(.85rem, 1.3vw, .95rem); font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .ach-item p  { font-size: clamp(.78rem, 1.1vw, .83rem); font-weight: 300; color: rgba(255,255,255,.5); line-height: 1.6; }
+
+    .ctr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 16px; }
+    .ctr-card {
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+      border-radius: var(--rlg); padding: clamp(20px, 3vw, 28px) clamp(16px, 2.5vw, 22px);
+      text-align: center; transition: background .3s;
+    }
+    .ctr-card:hover { background: rgba(255,255,255,.08); }
+    .ctr-n { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; color: var(--gold); line-height: 1; letter-spacing: -1px; }
+    .ctr-l { font-size: clamp(.68rem, 1vw, .75rem); font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.35); margin-top: 8px; }
+
+    /* ══════════════════════════════════════════════════
+       15. TESTIMONIALS
+    ══════════════════════════════════════════════════ */
+    #testi { background: var(--white); }
+    .testi-hd { margin-bottom: clamp(32px, 5vw, 52px); }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: 20px;
+    }
+
+    .tc {
+      background: var(--grey); border-radius: var(--rlg);
+      padding: clamp(22px, 4vw, 32px) clamp(18px, 3vw, 26px);
+      border: 1.5px solid var(--grey-bd); transition: var(--tr);
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .tc:hover { box-shadow: var(--sh-md); background: var(--white); border-color: var(--gold); transform: translateY(-3px); }
+
+    .tc-stars { display: flex; gap: 3px; }
+    .tc-stars svg { width: 14px; height: 14px; fill: var(--gold); }
+
+    .tc-txt {
+      font-size: clamp(.84rem, 1.3vw, .93rem); font-weight: 300;
+      color: var(--text-soft); line-height: 1.8; font-style: italic;
+      padding-left: 14px; border-left: 2px solid var(--gold); flex: 1;
+    }
+
+    .tc-author { display: flex; align-items: center; gap: 10px; }
+    .tc-av {
+      width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+      background: var(--green); display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: .95rem; color: var(--gold);
+    }
+    .tc-name { font-size: .87rem; font-weight: 700; color: var(--text); }
+    .tc-role { font-size: .74rem; color: var(--grey-dk); }
+
+    /* ══════════════════════════════════════════════════
+       16. REGISTER CTA BAND
+    ══════════════════════════════════════════════════ */
+    #reg { background: var(--gold); padding-block: clamp(60px, 8vw, 88px); position: relative; overflow: hidden; }
+    #reg::before {
+      content: 'JOIN'; position: absolute; right: -16px; top: 50%;
+      transform: translateY(-50%);
+      font-size: clamp(6rem, 18vw, 14rem); font-weight: 900;
+      color: rgba(11,61,46,.06); line-height: 1; pointer-events: none; letter-spacing: -4px;
+    }
+    .reg-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 32px; flex-wrap: wrap; position: relative; z-index: 1;
+    }
+    .reg-txt { flex: 1; min-width: min(280px, 100%); }
+    .reg-txt .h-lg { color: var(--green-deep); line-height: 1.1; }
+    .reg-txt p     { font-size: clamp(.88rem, 1.3vw, 1rem); font-weight: 300; color: rgba(11,61,46,.65); margin-top: 10px; }
+    .reg-acts { display: flex; flex-direction: column; gap: 10px; flex-shrink: 0; min-width: min(240px, 100%); }
+
+    /* ══════════════════════════════════════════════════
+       17. CONTACT
+    ══════════════════════════════════════════════════ */
+    #contact { background: var(--grey); }
+
+    .con-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: clamp(28px, 5vw, 60px);
+      align-items: start;
+    }
+    .con-left { display: flex; flex-direction: column; gap: 22px; }
+
+    .ci {
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .ci-ico {
+      width: 42px; height: 42px; flex-shrink: 0;
+      background: var(--white); border: 1.5px solid var(--grey-bd);
+      border-radius: var(--r); display: flex; align-items: center; justify-content: center;
+      font-size: 1.05rem;
+    }
+    .ci-lbl { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 3px; }
+    .ci-val { font-size: clamp(.84rem, 1.2vw, .9rem); color: var(--text-soft); line-height: 1.65; }
+    .ci-val a { color: var(--green); font-weight: 500; }
+    .ci-val a:hover { text-decoration: underline; }
+
+    .map-box { border-radius: var(--rlg); overflow: hidden; border: 1.5px solid var(--grey-bd); }
+    .map-box iframe { display: block; width: 100%; height: 200px; border: none; }
+
+    .wa-cta {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--wa); color: var(--white);
+      padding: 15px 22px; border-radius: 10px; font-weight: 700;
+      font-size: clamp(.9rem, 1.5vw, 1rem); transition: var(--tr);
+      width: 100%; border: none; cursor: pointer;
+    }
+    .wa-cta:hover { background: #1fb858; transform: translateY(-2px); box-shadow: 0 6px 24px rgba(37,211,102,.4); }
+    .wa-cta svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+    .con-right { display: flex; flex-direction: column; gap: 14px; }
+    .map-card {
+      background: var(--white); border-radius: var(--rlg);
+      padding: clamp(20px, 3vw, 28px); border: 1.5px solid var(--grey-bd);
+    }
+    .map-card h3 { margin-bottom: 10px; }
+    .map-card p  { font-size: clamp(.82rem, 1.2vw, .9rem); color: var(--text-soft); margin-bottom: 16px; line-height: 1.7; }
+    .con-right .map-box iframe { height: clamp(200px, 30vw, 300px); }
+
+    /* ══════════════════════════════════════════════════
+       18. FOOTER
+    ══════════════════════════════════════════════════ */
+    footer { background: var(--green-deep); padding-block: clamp(40px, 6vw, 56px) 24px; }
+
+    .foot-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: clamp(24px, 4vw, 48px);
+      padding-bottom: clamp(32px, 5vw, 44px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      margin-bottom: 22px;
+    }
+
+    .foot-brand-txt { font-size: clamp(.8rem, 1.2vw, .85rem); font-weight: 300; color: rgba(255,255,255,.45); line-height: 1.75; margin-top: 14px; }
+    .foot-logo { display: flex; align-items: center; gap: 10px; }
+    .foot-logo .logo-name { color: var(--white); }
+    .foot-logo .logo-tag  { color: rgba(255,255,255,.35); }
+
+    .socials { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+    .soc {
+      width: 34px; height: 34px; border-radius: 7px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .8rem; color: rgba(255,255,255,.45); transition: var(--tr);
+    }
+    .soc:hover { background: var(--gold); border-color: var(--gold); color: var(--green-deep); }
+
+    .foot-col h5 { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .foot-col a {
+      display: block; font-size: clamp(.8rem, 1.2vw, .85rem); font-weight: 300;
+      color: rgba(255,255,255,.45); margin-bottom: 9px; transition: color .2s;
+    }
+    .foot-col a:hover { color: var(--white); }
+
+    .foot-btm {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 8px;
+      font-size: clamp(.7rem, 1vw, .78rem); font-weight: 300;
+      color: rgba(255,255,255,.22);
+    }
+
+    /* ══════════════════════════════════════════════════
+       19. WHATSAPP FLOAT
+    ══════════════════════════════════════════════════ */
+    .wa-float {
+      position: fixed; bottom: 22px; right: 20px; z-index: 980;
+      width: clamp(48px, 8vw, 56px); height: clamp(48px, 8vw, 56px);
+      border-radius: 50%; background: var(--wa);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 22px rgba(37,211,102,.55);
+      animation: waPulse 3s ease infinite; transition: transform .3s;
+    }
+    .wa-float:hover { transform: scale(1.1); }
+    .wa-float svg { width: 26px; height: 26px; }
+    .wa-tip {
+      position: absolute; right: calc(100% + 10px);
+      background: var(--text); color: var(--white);
+      font-size: .76rem; font-weight: 500; padding: 6px 11px;
+      border-radius: 6px; white-space: nowrap; pointer-events: none;
+      opacity: 0; transition: opacity .2s; font-family: var(--ff);
+    }
+    .wa-float:hover .wa-tip { opacity: 1; }
+    @keyframes waPulse {
+      0%,100% { box-shadow: 0 4px 22px rgba(37,211,102,.55); }
+      50%      { box-shadow: 0 4px 30px rgba(37,211,102,.9), 0 0 0 10px rgba(37,211,102,.1); }
+    }
+
+    /* ══════════════════════════════════════════════════
+       20. RESPONSIVE BREAKPOINTS
+         — Mobile first adjustments, from largest down
+    ══════════════════════════════════════════════════ */
+
+    /* ── Tablet landscape / small desktop (≤ 1024px) ── */
+    @media (max-width: 1024px) {
+      .nav-links, .nav-right .btn-green { display: none; }
+      .ham { display: flex; }
+
+      .about-grid   { grid-template-columns: 1fr; }
+      .about-float  { display: none; }
+      .about-badge  { left: 8px; }
+      .about-main   { aspect-ratio: 16/9; }
+
+      .fac-layout   { grid-template-columns: 1fr; }
+      .ach-grid     { grid-template-columns: 1fr; }
+      .con-grid     { grid-template-columns: 1fr; }
+
+      .foot-top     { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* ── Tablet portrait (≤ 768px) ── */
+    @media (max-width: 768px) {
+      .sp  { padding-block: 64px; }
+      .spm { padding-block: 44px; }
+
+      .hero-dots { display: none; }
+
+      /* Gallery: 2 cols equal */
+      .gal-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+
+      /* Stats: 2 per row on very narrow */
+      .stats-row { grid-template-columns: repeat(3, 1fr); }
+
+      /* MV boxes stack */
+      .mv-row { grid-template-columns: 1fr; }
+
+      /* Prog head stack */
+      .prog-hd { flex-direction: column; align-items: flex-start; }
+
+      /* Register band */
+      .reg-inner { flex-direction: column; }
+      .reg-acts  { width: 100%; }
+      .reg-acts .btn { width: 100%; }
+
+      /* Footer */
+      .foot-top { grid-template-columns: 1fr 1fr; gap: 20px; }
+      .foot-btm { flex-direction: column; text-align: center; }
+    }
+
+    /* ── Mobile landscape / large phone (≤ 600px) ── */
+    @media (max-width: 600px) {
+      .sp  { padding-block: 56px; }
+
+      /* Prog grid: single col */
+      .prog-grid { grid-template-columns: 1fr; }
+
+      /* Fac grid: single col */
+      .fac-grid  { grid-template-columns: 1fr; }
+
+      /* Gallery: 1 col */
+      .gal-grid  { grid-template-columns: 1fr; }
+      .gi img    { aspect-ratio: 16/9; }
+
+      /* Counter cards */
+      .ctr-grid  { grid-template-columns: 1fr 1fr; }
+
+      /* Testi: single col */
+      .testi-grid { grid-template-columns: 1fr; }
+
+      /* Footer: full stack */
+      .foot-top { grid-template-columns: 1fr; }
+
+      /* Hero buttons full width */
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
+
+      /* Stats: 2 col grid */
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stat-blk + .stat-blk::before { display: none; }
+      .stat-blk { border-top: 1px solid rgba(255,255,255,.08); }
+      .stat-blk:nth-child(odd)  { border-right: 1px solid rgba(255,255,255,.08); }
+    }
+
+    /* ── Small mobile (≤ 400px) ── */
+    @media (max-width: 400px) {
+      .wrap       { width: 96%; }
+      .logo-tag   { display: none; }
+      .about-badge .num { font-size: 1.4rem; }
+
+      /* Stats 1 col */
+      .stats-row  { grid-template-columns: 1fr 1fr; }
+
+      /* Counter 2 col always */
+      .ctr-grid   { grid-template-columns: 1fr 1fr; }
+
+      /* coach row wrap */
+      .coach-row  { flex-direction: column; align-items: flex-start; }
+    }
+
+    /* ── Very small (≤ 320px) ── */
+    @media (max-width: 320px) {
+      html { font-size: 14px; }
+      .ctr-grid  { grid-template-columns: 1fr; }
+      .fac-grid  { grid-template-columns: 1fr; }
+    }
+
+    /* ── Large screens (≥ 1400px) ── */
+    @media (min-width: 1400px) {
+      .wrap { max-width: 1280px; }
+      .prog-grid { grid-template-columns: repeat(3, 1fr); }
+      .testi-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* ── Touch devices: disable hover transforms ── */
+    @media (hover: none) {
+      .prog-card:hover,
+      .fac-card:hover,
+      .tc:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="wrap nav-row">
+
+    <a href="#hero" class="logo" aria-label="BV Sagar Cricket Academy">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+          <path d="M17.5 2c-.55 0-1.07.22-1.45.59L4 14.66 9.34 20l12.07-12.05c.77-.77.77-2.02 0-2.8L18.95 2.6A2.04 2.04 0 0017.5 2zM5 18l-3 3 1.5 1.5 3-3L5 18z"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">BV Sagar Cricket Academy</span>
+        <span class="logo-tag">Jaggaiahpeta · NTR District · AP</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#about"       class="nl">About</a></li>
+      <li><a href="#programs"    class="nl">Programs</a></li>
+      <li><a href="#facilities"  class="nl">Facilities</a></li>
+      <li><a href="#gallery"     class="nl">Gallery</a></li>
+      <li><a href="#ach"         class="nl">Achievements</a></li>
+      <li><a href="#contact"     class="nl">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20join%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta.%20Please%20share%20enrollment%20details."
+         class="btn btn-green" target="_blank" rel="noopener">Join Now</a>
+      <button class="ham" id="hamBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+  <a href="#about"      class="dl">About</a>
+  <a href="#programs"   class="dl">Programs</a>
+  <a href="#facilities" class="dl">Facilities</a>
+  <a href="#gallery"    class="dl">Gallery</a>
+  <a href="#ach"        class="dl">Achievements</a>
+  <a href="#contact"    class="dl">Contact</a>
+  <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20join%20BV%20Sagar%20Cricket%20Academy."
+     class="btn btn-wa" target="_blank" rel="noopener" style="margin-top:8px;">
+    Join Now on WhatsApp
+  </a>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="hero" aria-label="Train Like a Pro">
+  <div class="hero-bg" role="img" aria-label="Cricket training at BV Sagar Academy"></div>
+  <div class="hero-ov"  aria-hidden="true"></div>
+  <div class="hero-dots" aria-hidden="true"></div>
+
+  <div class="hero-wrap">
+    <div class="wrap">
+      <div class="hero-inner">
+        <p class="hero-tag">Professional Cricket Coaching · Jaggaiahpeta, AP</p>
+
+        <h1 class="hero-h1 h-xl">
+          Train<br><span class="gold">Like a Pro</span>
+        </h1>
+
+        <p class="hero-sub">
+          Professional Cricket Coaching at BV Sagar Cricket Academy — the leading cricket academy in Jaggaiahpeta, NTR District, Andhra Pradesh. Developing champions of all ages.
+        </p>
+
+        <div class="hero-btns">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20join%20BV%20Sagar%20Cricket%20Academy%20in%20Jaggaiahpeta.%20Please%20share%20enrollment%20details."
+             class="btn btn-gold" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Join Now
+          </a>
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20have%20a%20question%20about%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+             class="btn btn-ow" target="_blank" rel="noopener">
+            Contact on WhatsApp
+          </a>
+        </div>
+
+        <p class="hero-loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Top Cricket Academy near Jaggaiahpeta · NTR District · Andhra Pradesh
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <div class="scroll-bar"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     STATS BAR
+════════════════════════════════════════ -->
+<section id="stats" aria-label="Academy statistics">
+  <div class="wrap">
+    <div class="stats-row">
+      <div class="stat-blk sr">
+        <div class="stat-n" data-target="500">0</div>
+        <div class="stat-l">Students Trained</div>
+      </div>
+      <div class="stat-blk sr d1">
+        <div class="stat-n" data-target="15">0</div>
+        <div class="stat-l">Years of Excellence</div>
+      </div>
+      <div class="stat-blk sr d2">
+        <div class="stat-n" data-target="60">0</div>
+        <div class="stat-l">District Selections</div>
+      </div>
+      <div class="stat-blk sr d3">
+        <div class="stat-n" data-target="12">0</div>
+        <div class="stat-l">Tournaments Won</div>
+      </div>
+      <div class="stat-blk sr d4">
+        <div class="stat-n" data-target="3">0</div>
+        <div class="stat-l">Expert Coaches</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about" class="sp" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="about-grid">
+
+      <div class="about-vis sr">
+        <div class="about-badge" aria-label="15 years of experience">
+          <div class="num">15</div>
+          <div class="lbl">Years</div>
+        </div>
+        <img class="about-main" loading="lazy"
+          src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
+          alt="Cricket coaching at BV Sagar Academy Jaggaiahpeta" />
+        <img class="about-float" loading="lazy"
+          src="https://images.unsplash.com/photo-1540747913346-19212a729b97?w=400&q=75"
+          alt="Practice match at the academy" />
+      </div>
+
+      <div class="about-txt">
+        <div class="sr d1">
+          <p class="tag">About the Academy</p>
+          <h2 class="h-lg" id="about-h" style="margin-top:12px;">
+            Jaggaiahpeta's<br>finest cricket<br>institution
+          </h2>
+        </div>
+        <p class="body sr d2">
+          BV Sagar Cricket Academy is NTR District's most trusted cricket training centre, based in Jaggaiahpeta, Andhra Pradesh. We bring professional coaching methodology, modern infrastructure, and a passion for the game to develop players of all skill levels — from beginners to state-level aspirants.
+        </p>
+        <div class="mv-row sr d3">
+          <div class="mv-box">
+            <h4>Our Mission</h4>
+            <p>Make professional cricket coaching accessible to every aspiring player in NTR District, AP.</p>
+          </div>
+          <div class="mv-box">
+            <h4>Our Vision</h4>
+            <p>Be Andhra Pradesh's leading cricket academy producing district and state-level players.</p>
+          </div>
+        </div>
+        <div class="coach-row sr d4">
+          <div class="coach-av" aria-hidden="true">BS</div>
+          <div>
+            <div class="coach-name">BV Sagar — Head Coach &amp; Founder</div>
+            <div class="coach-role">Former First-Class Cricketer · NCA Certified · Jaggaiahpeta, AP</div>
+            <div class="chips">
+              <span class="chip">BCCI Level 2</span>
+              <span class="chip">NCA Certified</span>
+              <span class="chip">15+ yrs</span>
+            </div>
+          </div>
+        </div>
+        <div class="sr d5">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20know%20more%20about%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+             class="btn btn-green" target="_blank" rel="noopener">
+            Enquire on WhatsApp →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     PROGRAMS
+════════════════════════════════════════ -->
+<section id="programs" class="sp" aria-labelledby="prog-h">
+  <div class="wrap">
+    <div class="prog-hd">
+      <div class="sr">
+        <p class="tag">Coaching Programs</p>
+        <h2 class="h-lg" id="prog-h" style="margin-top:12px;">Programs for<br>every level</h2>
+      </div>
+      <p class="body sr d2" style="max-width:340px;">
+        Structured training from fundamentals to elite performance — tailored to your age and skill.
+      </p>
+    </div>
+
+    <div class="prog-grid">
+      <div class="prog-card sr" data-num="01">
+        <div class="prog-ico" aria-hidden="true">🌱</div>
+        <div class="prog-lvl">Level 01</div>
+        <h3>Beginner</h3>
+        <p>Build strong cricket foundations in a fun, encouraging environment — perfect for first-time cricketers in Jaggaiahpeta.</p>
+        <div class="prog-tags">
+          <span class="ptag">Under 12</span>
+          <span class="ptag">6 Months</span>
+          <span class="ptag">Weekends</span>
+        </div>
+        <div class="prog-skills">
+          <div class="ps">Basic batting stance &amp; grip</div>
+          <div class="ps">Introductory bowling action</div>
+          <div class="ps">Fielding fundamentals</div>
+          <div class="ps">Game rules &amp; awareness</div>
+        </div>
+        <div class="prog-btn">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20am%20interested%20in%20the%20Beginner%20program%20at%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+             class="btn btn-og btn-full" target="_blank" rel="noopener">Enroll Now →</a>
+        </div>
+      </div>
+
+      <div class="prog-card sr d1" data-num="02">
+        <div class="prog-ico" aria-hidden="true">⚡</div>
+        <div class="prog-lvl">Level 02</div>
+        <h3>Intermediate</h3>
+        <p>Refine technique and match awareness. For players ready to step up and target district-level selection in NTR District.</p>
+        <div class="prog-tags">
+          <span class="ptag">Under 16</span>
+          <span class="ptag">1 Year</span>
+          <span class="ptag">5 Days/Week</span>
+        </div>
+        <div class="prog-skills">
+          <div class="ps">Advanced batting &amp; shot selection</div>
+          <div class="ps">Spin &amp; pace bowling</div>
+          <div class="ps">Tactical fielding drills</div>
+          <div class="ps">Fitness conditioning</div>
+        </div>
+        <div class="prog-btn">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20am%20interested%20in%20the%20Intermediate%20program%20at%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+             class="btn btn-gold btn-full" target="_blank" rel="noopener">Enroll Now →</a>
+        </div>
+      </div>
+
+      <div class="prog-card sr d2" data-num="03">
+        <div class="prog-ico" aria-hidden="true">🏆</div>
+        <div class="prog-lvl">Level 03</div>
+        <h3>Advanced</h3>
+        <p>Elite coaching for players targeting state selection. Data-driven, video-analysed, performance-focused.</p>
+        <div class="prog-tags">
+          <span class="ptag">Adults / U-19</span>
+          <span class="ptag">Ongoing</span>
+          <span class="ptag">Daily</span>
+        </div>
+        <div class="prog-skills">
+          <div class="ps">Video analysis &amp; performance review</div>
+          <div class="ps">Mental toughness coaching</div>
+          <div class="ps">Tournament &amp; selection prep</div>
+          <div class="ps">Strength &amp; conditioning</div>
+        </div>
+        <div class="prog-btn">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20am%20interested%20in%20the%20Advanced%20Elite%20program%20at%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+             class="btn btn-green btn-full" target="_blank" rel="noopener">Enroll Now →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     FACILITIES
+════════════════════════════════════════ -->
+<section id="facilities" class="sp" aria-labelledby="fac-h">
+  <div class="wrap">
+    <div class="fac-layout">
+
+      <div class="fac-txt">
+        <div class="sr">
+          <p class="tag">Infrastructure</p>
+          <h2 class="h-lg" id="fac-h" style="margin-top:12px;">World-class<br>facilities</h2>
+        </div>
+        <p class="body sr d1">
+          Everything a serious cricketer needs — right here in Jaggaiahpeta, NTR District. Our facilities are built to professional standards to give every student a competitive edge.
+        </p>
+        <div class="sr d2">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20would%20like%20to%20visit%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta%20and%20see%20the%20facilities."
+             class="btn btn-gold" target="_blank" rel="noopener">Book a Visit →</a>
+        </div>
+      </div>
+
+      <div class="fac-grid">
+        <div class="fac-card sr">
+          <div class="fac-img">
+            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=500&q=75"
+              alt="Practice nets at BV Sagar Cricket Academy Jaggaiahpeta" loading="lazy" />
+          </div>
+          <div class="fac-body">
+            <div class="fac-ico" aria-hidden="true">🕸️</div>
+            <h4>Practice Nets</h4>
+            <p>6 professional batting &amp; bowling nets with LED lighting.</p>
+          </div>
+        </div>
+        <div class="fac-card sr d1">
+          <div class="fac-img">
+            <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?w=500&q=75"
+              alt="Turf wicket at BV Sagar Academy" loading="lazy" />
+          </div>
+          <div class="fac-body">
+            <div class="fac-ico" aria-hidden="true">🏟️</div>
+            <h4>Turf Wickets</h4>
+            <p>Match-standard turf pitch for realistic game training.</p>
+          </div>
+        </div>
+        <div class="fac-card sr d2">
+          <div class="fac-img">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&q=75"
+              alt="Fitness area at the academy" loading="lazy" />
+          </div>
+          <div class="fac-body">
+            <div class="fac-ico" aria-hidden="true">💪</div>
+            <h4>Fitness Training</h4>
+            <p>Full gym with cricket-specific strength &amp; agility programs.</p>
+          </div>
+        </div>
+        <div class="fac-card sr d3">
+          <div class="fac-img">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=500&q=75"
+              alt="Premium cricket equipment" loading="lazy" />
+          </div>
+          <div class="fac-body">
+            <div class="fac-ico" aria-hidden="true">🧰</div>
+            <h4>Premium Equipment</h4>
+            <p>Top-grade bats, pads, helmets, gloves &amp; bowling machine.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     GALLERY
+════════════════════════════════════════ -->
+<section id="gallery" class="sp" aria-labelledby="gal-h">
+  <div class="wrap">
+    <div class="gal-intro sr">
+      <p class="tag" style="justify-content:center;">Gallery</p>
+      <h2 class="h-lg" id="gal-h" style="margin-top:12px;">Life at the Academy</h2>
+    </div>
+    <div class="gal-grid" role="list">
+      <div class="gi sr"    role="listitem"><img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=700&q=75" alt="Training at BV Sagar Cricket Academy Jaggaiahpeta" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+      <div class="gi sr d1" role="listitem"><img src="https://images.unsplash.com/photo-1540747913346-19212a729b97?w=500&q=75" alt="Match day at the academy" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+      <div class="gi sr d2" role="listitem"><img src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=500&q=75" alt="Batting coaching session" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+      <div class="gi sr d1" role="listitem"><img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?w=500&q=75" alt="Fielding drills NTR District" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+      <div class="gi sr d2" role="listitem"><img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=700&q=75" alt="Team photo BV Sagar Academy" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+      <div class="gi sr d3" role="listitem"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=75" alt="Fitness training for cricket" loading="lazy" /><div class="gi-ov"><div class="gi-zm">⊕</div></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     ACHIEVEMENTS
+════════════════════════════════════════ -->
+<section id="ach" class="sp" aria-labelledby="ach-h">
+  <div class="wrap ach-inner">
+    <div class="ach-grid">
+      <div>
+        <p class="tag ach-tag sr">Our Pride</p>
+        <h2 class="h-lg ach-h sr d1" id="ach-h" style="margin-top:12px;">
+          Milestones that<br><span class="gold">define us</span>
+        </h2>
+        <p class="body sr d2" style="color:rgba(255,255,255,.5); margin-top:14px;">
+          From Jaggaiahpeta to state arenas, our alumni are making their mark on Andhra Pradesh cricket.
+        </p>
+        <div class="ach-list">
+          <div class="ach-item sr d1">
+            <div class="ach-dot" aria-hidden="true">🏅</div>
+            <div>
+              <h4>District Team Selections</h4>
+              <p>60+ students selected for NTR &amp; Krishna District BCCI age-group tournaments.</p>
+            </div>
+          </div>
+          <div class="ach-item sr d2">
+            <div class="ach-dot" aria-hidden="true">⭐</div>
+            <div>
+              <h4>State-Level Cricketers</h4>
+              <p>12 alumni representing Andhra Pradesh in state competitions.</p>
+            </div>
+          </div>
+          <div class="ach-item sr d3">
+            <div class="ach-dot" aria-hidden="true">🏆</div>
+            <div>
+              <h4>Tournament Champions</h4>
+              <p>Academy teams have won 12+ inter-academy &amp; district-level titles across AP.</p>
+            </div>
+          </div>
+          <div class="ach-item sr d4">
+            <div class="ach-dot" aria-hidden="true">📺</div>
+            <div>
+              <h4>Media Recognition</h4>
+              <p>Featured in AP sports media for outstanding coaching outcomes in NTR District.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ctr-grid sr d2">
+        <div class="ctr-card"><div class="ctr-n">500+</div><div class="ctr-l">Students Trained</div></div>
+        <div class="ctr-card"><div class="ctr-n">60+</div><div class="ctr-l">District Selections</div></div>
+        <div class="ctr-card"><div class="ctr-n">12</div><div class="ctr-l">State Players</div></div>
+        <div class="ctr-card"><div class="ctr-n">15+</div><div class="ctr-l">Years Excellence</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section id="testi" class="sp" aria-labelledby="testi-h">
+  <div class="wrap">
+    <div class="testi-hd sr">
+      <p class="tag">Student Stories</p>
+      <h2 class="h-lg" id="testi-h" style="margin-top:12px;">What students &amp; parents say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="tc sr">
+        <div class="tc-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="tc-txt">Coach Sagar's structured coaching transformed my son. Within a year of joining BV Sagar Academy in Jaggaiahpeta, he was selected for the NTR District team. Best cricket academy in the area!</p>
+        <div class="tc-author">
+          <div class="tc-av" aria-hidden="true">RK</div>
+          <div><div class="tc-name">Rajesh Kumar</div><div class="tc-role">Parent of U-14 student · Jaggaiahpeta</div></div>
+        </div>
+      </div>
+      <div class="tc sr d1">
+        <div class="tc-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="tc-txt">Trained at multiple academies in AP — nothing compares to BV Sagar Academy. Video analysis sessions completely changed my batting. The best professional cricket coaching in NTR District.</p>
+        <div class="tc-author">
+          <div class="tc-av" aria-hidden="true">AS</div>
+          <div><div class="tc-name">Arjun Sharma</div><div class="tc-role">Advanced Batch · Age 17</div></div>
+        </div>
+      </div>
+      <div class="tc sr d2">
+        <div class="tc-stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="tc-txt">Excellent facilities and truly caring coaches. My daughter has fallen in love with cricket since joining. The culture of discipline and fun makes it the best choice in NTR District.</p>
+        <div class="tc-author">
+          <div class="tc-av" aria-hidden="true">PR</div>
+          <div><div class="tc-name">Padma Rao</div><div class="tc-role">Parent of U-12 student · NTR District</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     REGISTER CTA BAND
+════════════════════════════════════════ -->
+<section id="reg" aria-label="Register Now">
+  <div class="wrap">
+    <div class="reg-inner">
+      <div class="reg-txt sr">
+        <h2 class="h-lg">Ready to start your<br>cricket journey?</h2>
+        <p>Join Jaggaiahpeta's finest cricket academy today — WhatsApp us and we'll respond within the hour.</p>
+      </div>
+      <div class="reg-acts sr d2">
+        <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20register%20at%20BV%20Sagar%20Cricket%20Academy%20in%20Jaggaiahpeta%20NTR%20District.%20Please%20share%20program%20and%20fee%20details."
+           class="btn btn-green" target="_blank" rel="noopener" style="font-size:clamp(.9rem,1.4vw,1rem); padding:clamp(13px,2vw,16px) clamp(22px,3vw,32px);">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Register Now on WhatsApp
+        </a>
+        <a href="https://wa.me/919000000000?text=Hi!%20I%20have%20some%20questions%20about%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta."
+           class="btn btn-og" target="_blank" rel="noopener">
+          Ask a Question
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section id="contact" class="sp" aria-labelledby="con-h">
+  <div class="wrap">
+    <div class="sr" style="margin-bottom:clamp(32px,5vw,52px);">
+      <p class="tag">Get In Touch</p>
+      <h2 class="h-lg" id="con-h" style="margin-top:12px;">Visit us in Jaggaiahpeta</h2>
+    </div>
+    <div class="con-grid">
+
+      <div class="con-left">
+        <div class="ci sr">
+          <div class="ci-ico" aria-hidden="true">📞</div>
+          <div><div class="ci-lbl">Phone</div><div class="ci-val"><a href="tel:+919000000000">+91 90000 00000</a></div></div>
+        </div>
+        <div class="ci sr d1">
+          <div class="ci-ico" aria-hidden="true">✉️</div>
+          <div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:info@bvsagarcricket.com">info@bvsagarcricket.com</a></div></div>
+        </div>
+        <div class="ci sr d2">
+          <div class="ci-ico" aria-hidden="true">📍</div>
+          <div><div class="ci-lbl">Address</div><div class="ci-val">BV Sagar Cricket Academy<br>Jaggaiahpeta, NTR District<br>Andhra Pradesh, India</div></div>
+        </div>
+        <div class="ci sr d3">
+          <div class="ci-ico" aria-hidden="true">🕐</div>
+          <div><div class="ci-lbl">Training Hours</div><div class="ci-val">Morning: 6:00 AM – 9:00 AM<br>Evening: 4:00 PM – 7:00 PM</div></div>
+        </div>
+
+        <div class="sr d4">
+          <a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20contact%20BV%20Sagar%20Cricket%20Academy%20in%20Jaggaiahpeta%20NTR%20District%20AP."
+             class="wa-cta" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="map-box sr d4">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30677.23!2d80.0952!3d17.0345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a354aacabf1f089%3A0x6e33d89df8fa6d7b!2sJaggaiahpeta%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="BV Sagar Cricket Academy location – Jaggaiahpeta NTR District AP">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="con-right sr d1">
+        <div class="map-card">
+          <h3 class="h-md">Find Us on the Map</h3>
+          <p>Located in Jaggaiahpeta, NTR District, Andhra Pradesh. Open Google Maps for turn-by-turn directions.</p>
+          <div class="map-box" style="margin-bottom:14px;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30677.23!2d80.0952!3d17.0345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a354aacabf1f089%3A0x6e33d89df8fa6d7b!2sJaggaiahpeta%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="BV Sagar Cricket Academy map – Jaggaiahpeta">
+            </iframe>
+          </div>
+          <a href="https://maps.app.goo.gl/EoyjrDNMmWsS2bzVA"
+             class="btn btn-gold" target="_blank" rel="noopener" style="width:100%; justify-content:center;">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.5 2c-.55 0-1.07.22-1.45.59L4 14.66 9.34 20l12.07-12.05c.77-.77.77-2.02 0-2.8L18.95 2.6A2.04 2.04 0 0017.5 2zM5 18l-3 3 1.5 1.5 3-3L5 18z"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">BV Sagar Cricket Academy</span>
+            <span class="logo-tag">Jaggaiahpeta · NTR District · AP</span>
+          </div>
+        </div>
+        <p class="foot-brand-txt">
+          Andhra Pradesh's trusted cricket coaching academy in Jaggaiahpeta, NTR District. Developing champions since 2009.
+        </p>
+        <div class="socials">
+          <a href="#" class="soc" aria-label="Facebook">f</a>
+          <a href="#" class="soc" aria-label="Instagram">in</a>
+          <a href="#" class="soc" aria-label="YouTube">▶</a>
+          <a href="#" class="soc" aria-label="Twitter">𝕏</a>
+          <a href="https://wa.me/919000000000" class="soc" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h5>Academy</h5>
+        <a href="#about">About Us</a>
+        <a href="#programs">Programs</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#ach">Achievements</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+
+      <div class="foot-col">
+        <h5>Programs</h5>
+        <a href="#programs">Beginner (U-12)</a>
+        <a href="#programs">Intermediate (U-16)</a>
+        <a href="#programs">Advanced (Adults)</a>
+        <a href="#programs">Batting Coaching</a>
+        <a href="#programs">Bowling Coaching</a>
+      </div>
+
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="tel:+919000000000">+91 90000 00000</a>
+        <a href="mailto:info@bvsagarcricket.com">info@bvsagarcricket.com</a>
+        <a href="https://maps.app.goo.gl/EoyjrDNMmWsS2bzVA" target="_blank" rel="noopener">Get Directions</a>
+        <a href="https://wa.me/919000000000?text=Hi!" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+
+    <div class="foot-btm">
+      <span>&copy; 2025 BV Sagar Cricket Academy, Jaggaiahpeta, NTR District, Andhra Pradesh.</span>
+      <span>Cricket Academy · Professional Cricket Coaching · NTR District AP</span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ════════════════════════════════════════
+     FLOATING WHATSAPP
+════════════════════════════════════════ -->
+<a href="https://wa.me/919000000000?text=Hi!%20I%20want%20to%20know%20about%20BV%20Sagar%20Cricket%20Academy%20Jaggaiahpeta%20NTR%20District."
+   class="wa-float" target="_blank" rel="noopener"
+   aria-label="Chat with BV Sagar Cricket Academy on WhatsApp">
+  <span class="wa-tip">Chat on WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="white" aria-hidden="true">
+    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+  </svg>
+</a>
+
+
+<!-- ════════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════ -->
+<script>
+  /* ── Navbar: solid on scroll ── */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('solid', window.scrollY > 60);
+  }, { passive: true });
+
+  /* ── Hamburger / Drawer ── */
+  const hamBtn      = document.getElementById('hamBtn');
+  const drawer      = document.getElementById('drawer');
+  const drawerClose = document.getElementById('drawerClose');
+
+  const openDrawer = () => {
+    drawer.classList.add('open');
+    hamBtn.classList.add('open');
+    hamBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  };
+  const closeDrawer = () => {
+    drawer.classList.remove('open');
+    hamBtn.classList.remove('open');
+    hamBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  };
+
+  hamBtn.addEventListener('click', () =>
+    drawer.classList.contains('open') ? closeDrawer() : openDrawer()
+  );
+  drawerClose.addEventListener('click', closeDrawer);
+  document.querySelectorAll('.dl').forEach(l => l.addEventListener('click', closeDrawer));
+
+  /* Close drawer on Escape key */
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+  /* ── Scroll Reveal ── */
+  const ro = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+  document.querySelectorAll('.sr').forEach(el => ro.observe(el));
+
+  /* ── Animated Stat Counters ── */
+  const animateStat = el => {
+    const target = parseInt(el.dataset.target, 10);
+    const suffix = el.textContent.includes('+') ? '+' : '';
+    let cur = 0;
+    const step = Math.max(1, Math.ceil(target / 55));
+    const t = setInterval(() => {
+      cur += step;
+      if (cur >= target) { cur = target; clearInterval(t); }
+      el.textContent = cur + '+';
+    }, 26);
+  };
+
+  const statsObs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      document.querySelectorAll('.stat-n[data-target]').forEach(animateStat);
+      statsObs.disconnect();
+    }
+  }, { threshold: 0.4 });
+
+  const statsEl = document.getElementById('stats');
+  if (statsEl) statsObs.observe(statsEl);
+
+  /* ── Active nav highlight on scroll ── */
+  const sections = document.querySelectorAll('section[id]');
+  const navAs    = document.querySelectorAll('.nl');
+
+  const activeObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navAs.forEach(a => a.style.color = '');
+        const match = document.querySelector(`.nl[href="#${e.target.id}"]`);
+        if (match) match.style.color = 'var(--gold)';
+      }
+    });
+  }, { threshold: 0.35 });
+
+  sections.forEach(s => activeObs.observe(s));
+</script>
+
+</body>
+</html>
